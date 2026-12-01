@@ -1,0 +1,9 @@
+HTTP/1.1 200 OK
+Date: Mon, 30 Nov 2026 04:44:29 GMT
+Server: Apache/2.4.10 (Debian)
+Link: <http://dc-2/index.php/wp-json/>; rel="https://api.w.org/"
+Link: <http://dc-2/>; rel=shortlink
+Vary: Accept-Encoding
+Transfer-Encoding: chunked
+Content-Type: text/html; charset=UTF-8
+

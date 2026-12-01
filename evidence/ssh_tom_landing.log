@@ -1,0 +1,25 @@
+### connected tom@10.0.2.8:7744
+
+$ id; hostname; uname -a
+[stderr] rbash: id: command not found
+rbash: hostname: command not found
+rbash: uname: command not found
+
+$ pwd; ls -la
+/home/tom
+total 40
+drwxr-x--- 3 tom  tom  4096 Mar 21  2019 .
+drwxr-xr-x 4 root root 4096 Mar 21  2019 ..
+-rwxr-x--- 1 tom  tom    66 Mar 21  2019 .bash_history
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .bash_login
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .bash_logout
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .bash_profile
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .bashrc
+-rwxr-x--- 1 tom  tom    95 Mar 21  2019 flag3.txt
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .profile
+drwxr-x--- 3 tom  tom  4096 Mar 21  2019 usr
+
+$ cat /home/tom/*.txt 2>/dev/null; echo ---; find /home/tom -maxdepth 2 -type f 2>/dev/null
+---
+[stderr] rbash: /dev/null: restricted: cannot redirect output
+rbash: /dev/null: restricted: cannot redirect output

@@ -1,0 +1,3 @@
+[SUCCESS] tom:parturient
+[AUTH FAILED] tom:wrongpassword-control (AuthenticationException)
+[AUTH FAILED] jerry:adipiscing (AuthenticationException)

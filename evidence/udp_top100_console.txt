@@ -1,0 +1,9 @@
+Starting Nmap 7.991 ( https://nmap.org ) at 2026-11-30 10:14 +0530
+Warning: 10.0.2.8 giving up on port because retransmission cap hit (2).
+Nmap scan report for 10.0.2.8
+Host is up (0.00057s latency).
+All 100 scanned ports on 10.0.2.8 are in ignored states.
+Not shown: 85 open|filtered udp ports (no-response), 15 closed udp ports (port-unreach)
+MAC Address: 08:00:27:4A:CF:74 (Oracle VirtualBox virtual NIC)
+
+Nmap done: 1 IP address (1 host up) scanned in 11.31 seconds

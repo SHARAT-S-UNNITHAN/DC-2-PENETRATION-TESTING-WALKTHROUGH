@@ -1,0 +1,25 @@
+- Nikto v2.6.1/
++ Target Host: dc-2
++ Target Port: 80
++ GET /: Link header(s) found with value(s): <http://dc-2/index.php/wp-json/>; rel="https://api.w.org/",<http://dc-2/>; rel=shortlink. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Link: 
++ MSJQVEFP /: Web Server returns a valid response with junk HTTP methods which may cause false positives.
++ GET /: Suggested security header missing: referrer-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Referrer-Policy: 
++ GET /: Suggested security header missing: strict-transport-security. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security: 
++ GET /: Suggested security header missing: x-content-type-options. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/X-Content-Type-Options: 
++ GET /: Suggested security header missing: content-security-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP: 
++ GET /: Suggested security header missing: permissions-policy. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Permissions-Policy: 
++ HEAD Apache/2.4.10 appears to be outdated (current is at least 2.4.68).
++ GET /icons/README: Apache default file found. See: https://www.vntweb.co.uk/apache-restricting-access-to-iconsreadme/: 
++ GET /wp-content/plugins/akismet/readme.txt: The WordPress Akismet plugin 'Tested up to' version usually matches the WordPress version.
++ GET /wp-links-opml.php: This WordPress script reveals the installed version.
++ GET /license.txt: License file found may identify site software.
++ GET /wp-includes/js/: Directory indexing found. See: CWE-548: 
++ GET /wp-includes/js/jquery/: Directory indexing found. See: CWE-548: 
++ GET /wp-content/themes/twentyseventeen/assets/images/: Directory indexing found. See: CWE-548: 
++ GET /wp-content/themes/twentyseventeen/assets/images/: A WordPress installation was found.
++ GET /wp-content/themes/twentyseventeen/assets/js/: Directory indexing found. See: CWE-548: 
++ GET /wp-content/themes/twentyseventeen/assets/js/: A WordPress installation was found.
++ GET /wp-login.php?action=register: Cookie wordpress_test_cookie created without the httponly flag. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Cookies: 
++ GET /wp-login.php: WordPress login found.
++ GET /: X-Frame-Options header is deprecated and was replaced with the Content-Security-Policy HTTP header with the frame-ancestors directive. See: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options: 
++ GET /: The X-Content-Type-Options header is not set. This could allow the user agent to render the content of the site in a different fashion to the MIME type. See: https://www.netsparker.com/web-vulnerability-scanner/vulnerabilities/missing-content-type-header/: 

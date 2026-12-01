@@ -1,0 +1,17 @@
+### connected tom@10.0.2.8:7744
+
+$ echo PATH=$PATH
+PATH=/home/tom/usr/bin
+
+$ cat flag3.txt
+[stderr] rbash: cat: command not found
+
+$ ls -la usr; ls -la usr/bin 2>/dev/null
+total 12
+drwxr-x--- 3 tom tom 4096 Mar 21  2019 .
+drwxr-x--- 3 tom tom 4096 Mar 21  2019 ..
+drwxr-x--- 2 tom tom 4096 Mar 21  2019 bin
+[stderr] rbash: /dev/null: restricted: cannot redirect output
+
+$ cat .bash_history
+[stderr] rbash: cat: command not found

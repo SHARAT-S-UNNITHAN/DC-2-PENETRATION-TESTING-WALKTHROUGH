@@ -1,0 +1,5 @@
+author=1 -> http://dc-2/index.php/author/admin/
+author=2 -> no-redirect
+author=3 -> http://dc-2/index.php/author/jerry/
+author=4 -> no-redirect
+author=5 -> no-redirect

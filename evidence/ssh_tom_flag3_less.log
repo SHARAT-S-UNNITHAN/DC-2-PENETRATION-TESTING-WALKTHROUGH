@@ -1,0 +1,16 @@
+### connected tom@10.0.2.8:7744
+
+$ less flag3.txt
+Poor old Tom is always running after Jerry. Perhaps he should su for all the stress he causes.
+
+$ less .bash_history
+ls
+cd ../..
+exit
+ls
+cd usr
+ls
+cd usr
+ls -l usr
+ls -l usr/bin
+exit

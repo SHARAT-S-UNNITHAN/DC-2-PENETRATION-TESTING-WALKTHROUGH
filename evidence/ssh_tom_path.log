@@ -1,0 +1,27 @@
+### connected tom@10.0.2.8:7744
+
+$ ls -la usr/bin
+total 8
+drwxr-x--- 2 tom tom 4096 Mar 21  2019 .
+drwxr-x--- 3 tom tom 4096 Mar 21  2019 ..
+lrwxrwxrwx 1 tom tom   13 Mar 21  2019 less -> /usr/bin/less
+lrwxrwxrwx 1 tom tom    7 Mar 21  2019 ls -> /bin/ls
+lrwxrwxrwx 1 tom tom   12 Mar 21  2019 scp -> /usr/bin/scp
+lrwxrwxrwx 1 tom tom   11 Mar 21  2019 vi -> /usr/bin/vi
+
+$ ls -la /home/tom
+total 40
+drwxr-x--- 3 tom  tom  4096 Mar 21  2019 .
+drwxr-xr-x 4 root root 4096 Mar 21  2019 ..
+-rwxr-x--- 1 tom  tom    66 Mar 21  2019 .bash_history
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .bash_login
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .bash_logout
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .bash_profile
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .bashrc
+-rwxr-x--- 1 tom  tom    95 Mar 21  2019 flag3.txt
+-rwxr-x--- 1 tom  tom    30 Mar 21  2019 .profile
+drwxr-x--- 3 tom  tom  4096 Mar 21  2019 usr
+
+$ echo $SHELL; echo $BASH
+/bin/rbash
+/bin/rbash

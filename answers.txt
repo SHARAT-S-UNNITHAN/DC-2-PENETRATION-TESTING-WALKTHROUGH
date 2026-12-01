@@ -1,0 +1,51 @@
+DC-2 (10.0.2.8) - ANSWERS
+Date: 2026-11-30
+No room/task questions were supplied. This is the clean flag/credential list
+with a one-line source for each. All verified live on the target.
+
+FLAGS
+-----
+Flag 1  : "Your usual wordlists probably won't work, so instead, maybe you just
+           need to be cewl. More passwords is always better, but sometimes you
+           just can't win them all. Log in as one to see the next flag. If you
+           can't find it, log in as another."
+          Source: http://dc-2/index.php/flag/ (public, HTTP 200)
+
+Flag 2  : "If you can't exploit WordPress and take a shortcut, there is another
+           way. Hope you found another entry point."
+          Source: http://dc-2/index.php/flag-2/ (authenticated as jerry; page id 21)
+
+Flag 3  : "Poor old Tom is always running after Jerry. Perhaps he should su for
+           all the stress he causes."
+          Source: /home/tom/flag3.txt (SSH as tom, read with less)
+
+Flag 4  : "Good to see that you've made it this far - but you're not home yet.
+           You still need to get the final flag (the only flag that really
+           counts!!!). No hints here - you're on your own now. :-)
+           Go on - git outta here!!!!"
+          Source: /home/jerry/flag4.txt (world-readable)
+
+Final   : ASCII "Well done" banner + "Congratulatons!!! A special thanks to all
+           those who sent me tweets and provided me with feedback - it's all
+           greatly appreciated. If you enjoyed this CTF, send me a tweet via
+           @DCAU7."
+          Source: /root/final-flag.txt (root, after sudo git pager escape)
+
+CREDENTIALS
+-----------
+WordPress : jerry / adipiscing
+            Source: wpscan wp-login spray with cewl wordlist; login verified at /wp-admin/
+WordPress : tom   / parturient
+            Source: wpscan wp-login spray with cewl wordlist
+System    : tom   / parturient   (SSH 7744)
+            Source: paramiko login, [SUCCESS] tom:parturient
+System    : jerry / adipiscing   (su from tom; direct SSH blocked by AllowUsers tom)
+            Source: interactive su jerry accepted the password; sshd_config has AllowUsers tom
+
+KEY FACTS
+---------
+Open TCP  : 80/tcp (Apache 2.4.10 Debian, WordPress 4.7.10)
+            7744/tcp (OpenSSH 6.7p1 Debian 5+deb8u7)
+UDP       : no confirmed open port (85 open|filtered, 15 closed) - inconclusive
+OS        : Debian GNU/Linux 8 (jessie), kernel 3.16.0-4-586 i686
+Privesc   : jerry has (root) NOPASSWD: /usr/bin/git -> GTFOBins pager -> root

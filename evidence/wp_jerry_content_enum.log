@@ -1,0 +1,33 @@
+=== authenticated /index.php/flag/ ===
+Flag – DC-2 Skip to content DC-2 Just another WordPress site Menu Welcome What We Do Our People Our Products Flag Flag Edit "Flag" Flag 1: Your usual wordlists probably won’t work, so instead, maybe you just need to be cewl. More passwords is always better, but sometimes you just can’t win them all. Log in as one to see the next flag. If you can’t find it, log in as another. Proudly powered by WordPress Skip to toolbar About WordPress About WordPress WordPress.org Documentation Support Forums Feedback DC-2 Dashboard 0 0 comments awaiting moderation New Post Media Page Edit Page Search G'day, Jerry Mouse Jerry Mouse jerry Edit My Profile Log Out Log Out
+
+=== post titles from edit.php ===
+post id=1 title='Hello world!'
+post id=1 title='Edit'
+post id=1 title='Trash'
+
+=== page titles from edit.php?post_type=page ===
+page id=17 title='Flag'
+page id=17 title='Edit'
+page id=17 title='Trash'
+page id=21 title='Flag 2'
+page id=21 title='Edit'
+page id=21 title='Trash'
+page id=12 title='Our People'
+page id=12 title='Edit'
+page id=12 title='Trash'
+page id=10 title='Our Products'
+page id=10 title='Edit'
+page id=10 title='Trash'
+page id=2 title='Sample Page'
+page id=2 title='Edit'
+page id=2 title='Trash'
+page id=4 title='Welcome'
+page id=4 title='Edit'
+page id=6 title='What We Do'
+page id=6 title='Edit'
+page id=6 title='Trash'
+
+=== REST posts (authenticated) ===
+status 400
+parse err 'str' object has no attribute 'get' {"code":"rest_invalid_param","message":"Invalid parameter(s): status","data":{"status":400,"params":{"status":"Status is forbidden."}}}

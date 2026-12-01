@@ -1,0 +1,9 @@
+# Nmap 7.991 scan initiated Mon Nov 30 10:14:00 2026 as: /usr/lib/nmap/nmap --privileged -Pn -T4 --top-ports 1000 --open -oN evidence/ports_quick.txt 10.0.2.8
+Nmap scan report for 10.0.2.8
+Host is up (0.0016s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+80/tcp open  http
+MAC Address: 08:00:27:4A:CF:74 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Mon Nov 30 10:14:01 2026 -- 1 IP address (1 host up) scanned in 0.71 seconds

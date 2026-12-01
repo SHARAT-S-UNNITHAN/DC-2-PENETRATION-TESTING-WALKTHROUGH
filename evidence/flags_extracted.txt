@@ -1,0 +1,20 @@
+FLAG 1 SOURCE: http://dc-2/index.php/flag/  (unauthenticated)
+Flag 1: Your usual wordlists probably won’t work, so instead, maybe you just need to be cewl. More passwords is always better, but sometimes you just can’t win them all. Log in as one to see the next flag. If you can’t find it, log in as another. 
+
+FLAG 2 SOURCE: http://dc-2/index.php/flag-2/  (authenticated as jerry; page id 21)
+Flag 2: If you can’t exploit WordPress and take a shortcut, there is another way. Hope you found another entry point. 
+
+FLAG 3 SOURCE: /home/tom/flag3.txt  (SSH as tom, read via less)
+Poor old Tom is always running after Jerry. Perhaps he should su for all the stress he causes.
+
+FLAG 4 SOURCE: /home/jerry/flag4.txt  (world-readable; read as root)
+Good to see that you've made it this far - but you're not home yet.
+You still need to get the final flag (the only flag that really counts!!!).
+No hints here - you're on your own now.  :-)
+Go on - git outta here!!!!
+
+FINAL FLAG SOURCE: /root/final-flag.txt  (read as root after sudo git pager escape)
+[ASCII art banner] Well done
+Congratulatons!!!
+A special thanks to all those who sent me tweets and provided me with feedback - it's all greatly appreciated.
+If you enjoyed this CTF, send me a tweet via @DCAU7.

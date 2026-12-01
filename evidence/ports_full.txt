@@ -1,0 +1,10 @@
+# Nmap 7.991 scan initiated Mon Nov 30 10:14:00 2026 as: /usr/lib/nmap/nmap --privileged -Pn -p- -T4 --open --min-rate 1500 -oN evidence/ports_full.txt 10.0.2.8
+Nmap scan report for 10.0.2.8
+Host is up (0.00041s latency).
+Not shown: 65533 closed tcp ports (reset)
+PORT     STATE SERVICE
+80/tcp   open  http
+7744/tcp open  raqmon-pdu
+MAC Address: 08:00:27:4A:CF:74 (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Mon Nov 30 10:14:04 2026 -- 1 IP address (1 host up) scanned in 4.27 seconds

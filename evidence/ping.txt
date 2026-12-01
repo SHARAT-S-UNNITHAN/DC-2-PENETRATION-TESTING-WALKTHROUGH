@@ -1,0 +1,9 @@
+PING 10.0.2.8 (10.0.2.8) 56(84) bytes of data.
+64 bytes from 10.0.2.8: icmp_seq=1 ttl=64 time=0.880 ms
+64 bytes from 10.0.2.8: icmp_seq=2 ttl=64 time=0.521 ms
+64 bytes from 10.0.2.8: icmp_seq=3 ttl=64 time=0.688 ms
+
+--- 10.0.2.8 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2016ms
+rtt min/avg/max/mdev = 0.521/0.696/0.880/0.146 ms
+10.0.2.8 dev eth0 lladdr 08:00:27:4a:cf:74 REACHABLE 

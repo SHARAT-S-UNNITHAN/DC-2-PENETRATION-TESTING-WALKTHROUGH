@@ -1,0 +1,15 @@
+[200 0] /wp-config.php
+[404 285] /wp-config.php.bak
+[404 282] /wp-config.php~
+[404 277] /.git/HEAD
+[404 280] /.svn/entries
+[404 278] /backup.zip
+[404 274] /db.sql
+[404 276] /uploads/
+[404 287] /wp-content/uploads/
+[200 0] /wp-content/plugins/
+[200 0] /wp-content/themes/
+[404 279] /phpinfo.php
+[403 292] /server-status
+[403 288] /.htaccess
+[403 288] /.htpasswd
